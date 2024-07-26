@@ -1,0 +1,1 @@
+![](https://github.com/sergeiown/Leaflet_FullScreen_Button/blob/main/favicon.png)
